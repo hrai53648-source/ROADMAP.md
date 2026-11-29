@@ -18,6 +18,4 @@ In starting, I faced problem in GitHub Pages deployment. My file was empty, then
 
 Thank you. Any questions?
 
----
-
-Ab ye wala sahi hai na? University ka naam kya likhu - wahi K.R. Mangalam likhu ya dusri hai?
+-
