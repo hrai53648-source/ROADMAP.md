@@ -1,4 +1,4 @@
-# K.R. MANGALAM UNIVERSITY | B.Tech CSE | LEARNING ROADMAP
+# K.R. MANGALAM UNIVERSITY | Bca cyber security | LEARNING ROADMAP
 # Name: Harshita Rai
 # GitHub: https://github.com/hrai53648-source
 # Updated: 29-11-2026
